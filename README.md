@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Hailey Graham
 
-<!--
-**haileygraham/haileygraham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical and Computer Engineering Student at Temple University
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing my technical skills through coursework, projects, IEEE involvement, and hands-on learning experiences.
+
+## Interests
+
+- Embedded Systems
+- Firmware Development
+- Digital Design
+- Computer Hardware
+- Software Development
+- Signal Processing
+
+## Education
+
+Temple University
+B.S. Electrical & Computer Engineering
+Expected Graduation: May 2029
+
+## Organizations
+
+- IEEE Student Member
+- IEEE Women in Engineering (WIE)
+
+## Current Focus
+
+Building technical skills through coursework and projects
